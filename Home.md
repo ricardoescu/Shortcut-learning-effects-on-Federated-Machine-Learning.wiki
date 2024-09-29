@@ -69,3 +69,31 @@ Testing is conducted in three stages for FL.
 1. Once training is fully finished, a final round of testing is carried out using the MNIST, cMNIST A, cMNIST B, and cMNIST C test sets.
 
 - The centralized model only has Stage 2 and 3 of testing due to it not having clients.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Bibliography
+1. McMahan, H. B., Moore, E., Ramage, D., Hampson, S., & Arcas, B. A. y. (2017). Communication-Efficient Learning of Deep Networks from Decentralized Data. ArXiv:1602.05629 [Cs]. http://arxiv.org/abs/1602.05629
+2. Németh, Gergely Dániel, Lozano, M. Á., Quadrianto, N., & Oliver, N. (2022). A Snapshot of the Frontiers of Client Selection in Federated Learning. ArXiv.org. https://arxiv.org/abs/2210.04607
+3. Shaheen, M., Farooq, M. S., Umer, T., & Kim, B.-S. (2022). Applications of Federated Learning; Taxonomy, Challenges, and Research Trends. Electronics, 11(4), 670. https://doi.org/10.3390/electronics11040670
+4. Chang, H., & Shokri, R. (2023). Bias Propagation in Federated Learning. ArXiv.org. http://arxiv.org/abs/2309.02160
+5. Qiu, G., Kuang, D., & Goel, S. (2024). Complexity Matters: Dynamics of Feature Learning in the Presence of Spurious Correlations. ArXiv.org. http://arxiv.org/abs/2403.03375
+6. Bharati, S., Mondal, M. R. H., Podder, P., & Prasath, V. B. S. (2022). Federated learning: Applications, challenges and future scopes. International Journal of Hybrid Intelligent Systems, 1–17. https://doi.org/10.3233/his-220006
+7. Wang, X., Zhao, H., Nahrstedt, K., & Koyejo, S. (n.d.). Robust and Personalized Federated Learning with Spurious Features: an Adversarial Approach. Retrieved September 29, 2024, from https://neurips2021workshopfl.github.io/NFFL-2021/papers/2021/Wang2021.pdf
+8. Ye, W., Zheng, G., Cao, X., Ma, Y., & Zhang, A. (2024). Spurious Correlations in Machine Learning: A Survey. ArXiv.org. http://arxiv.org/abs/2402.12715
+9. Pan, Z., Jiashi, F., Chao, M., Caiming, X., Hong, H., Steven Chu, & Weinan, E. (2020). Towards Theoretically Understanding Why Sgd Generalizes Better Than Adam in Deep Learning. Advances in Neural Information Processing Systems, 33. https://proceedings.neurips.cc/paper/2020/hash/f3f27a324736617f20abbf2ffd806f6d-Abstract.html
+10. Nagarajan, V., Andreassen, A., & Neyshabur, B. (2020). Understanding the Failure Modes of Out-of-Distribution Generalization. ArXiv.org. http://arxiv.org/abs/2010.15775
