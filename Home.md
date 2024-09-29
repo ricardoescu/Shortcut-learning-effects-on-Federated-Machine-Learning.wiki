@@ -41,6 +41,31 @@ Experiment 9 (3 clients): Client 1 has only cMNIST A, client 2 gets only cMNIST 
 
 ## Training
 1. All models are trained throughout 10 epochs.
+2. Every experiment is repeated 3 times to get the Standard Deviation.
+3. In FL first all clients are individually trained and then the parameters are directly passed to the global model. The strategy used is FedAvg.
+4. The loss function uses the MNIST validation set.
+5. Before training, datasets are divided in subsets of 4 (or 3 for experiment 9), and one of these is assigned at random to the corresponding client
+   1. For example, in experiment 1 cMNIST A is divided in 4 subsets, and in each iteration of the experiment, client 1 will receive one of those subsets at random.
 
 ## Testing
-1. Testing is divided in two parts:
+### Test sets
+All 4 datasets possess a different test set.
+3 types of testing:
+1. Bias 'neutral', corresponding to the MNIST test set, as no artificially injected spurious correlations are present.
+2. Bias 'aligned', corresponding to cMNIST A test set, as for experiments 1-5 this is the bias during training.
+3. Bias 'conflicting', corresponding to cMNIST B test set for experiments 1-5, due to the conflict with the bias introduced by cMNIST A.
+cMNIST C test set is an extra bias conflicting test set used primarily for experiments 6-9 due to the cMNIST B usage.
+
+### Test settings
+Testing is conducted in three stages for FL.
+#### Stage 1:
+1. Each individual client is tested using the mnist validation set
+
+#### Stage 2
+1. After passing the parameters from all clients, the newly updated model is tested against MNIST, cMNIST A and cMNIST B test sets.
+2. The results from this does not contribute to the training at any point.
+
+#### Stage 3
+1. Once training is fully finished, a final round of testing is carried out using the MNIST, cMNIST A, cMNIST B, and cMNIST C test sets.
+
+- The centralized model only has Stage 2 and 3 of testing due to it not having clients.
