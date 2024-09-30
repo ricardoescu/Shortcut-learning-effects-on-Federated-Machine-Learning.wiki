@@ -72,7 +72,15 @@ Testing is conducted in three stages for FL.
 
 
 
-
+# Main results
+## General Spurious correlations effects
+1. Decreased performance
+2. More time before reaching convergence
+## Optimizer selection: SGD vs Adam
+### Client by client
+### Tests
+## Training with conflicting datasets
+## FL reaction to SC vs Centralized reaction
 
 
 
