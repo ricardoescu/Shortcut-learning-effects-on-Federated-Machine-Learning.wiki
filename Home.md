@@ -104,10 +104,17 @@ Natural regularizer
 Experiment 2 vs experiment 6
 ![image](https://github.com/user-attachments/assets/a85cd69a-5143-4e23-9df4-8e6d20ce347c)
 ![image](https://github.com/user-attachments/assets/f0231b04-2502-4a1f-ba1d-0f502d30cbf9)
+![image](https://github.com/user-attachments/assets/1e4e3b63-d69e-4972-842f-148caf372b44)
+![image](https://github.com/user-attachments/assets/0369615c-0d27-4f40-84d5-aa42273ca01f)
 
-exp3 vs exp7
+
 exp4 vs exp8
+![image](https://github.com/user-attachments/assets/47afd1db-deeb-4b01-b91c-3e5fda60a2d7)
+
 ## FL reaction to SC vs Centralized reaction
+![image](https://github.com/user-attachments/assets/0bb1cc06-c8f7-49ca-a134-d7aae4918e24)
+![image](https://github.com/user-attachments/assets/25d119f5-1870-44ab-b685-3c7e2341053e)
+![image](https://github.com/user-attachments/assets/1b908c5e-74ed-4b00-bd3d-a37b5fa993d7)
 
 
 
