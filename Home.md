@@ -76,10 +76,37 @@ Testing is conducted in three stages for FL.
 ## General Spurious correlations effects
 1. Decreased performance
 2. More time before reaching convergence
+![image](https://github.com/user-attachments/assets/52618c92-fddc-4ff4-92cd-62c61d0b13e8)
+
+3. Better accuracy if the spurious correlations are allowed
+![image](https://github.com/user-attachments/assets/41ca0c5c-dad7-4d5b-8ec3-bfdda516901d)
+
+
+Compare just the effects in 5 first experiments
 ## Optimizer selection: SGD vs Adam
+
 ### Client by client
+Choose like a couple experiments
+Exp2 
+![image](https://github.com/user-attachments/assets/f7183d91-0047-49c4-bb01-772ae40eac0c)
+![image](https://github.com/user-attachments/assets/959beedf-806d-4f5e-8f75-f15b114776c7)
 ### Tests
+![image](https://github.com/user-attachments/assets/690d2d4d-9de1-4283-ab07-fc15edde1ee8)
+![image](https://github.com/user-attachments/assets/113060a0-0ef1-404f-ac28-1dafc9adfc00)
+
+
+![image](https://github.com/user-attachments/assets/d6830081-62c2-4fc7-9a83-9b4c54785092)
+![image](https://github.com/user-attachments/assets/ade0e8a8-860e-4c39-94fd-406179fdebac)
+
+
 ## Training with conflicting datasets
+Natural regularizer
+Experiment 2 vs experiment 6
+![image](https://github.com/user-attachments/assets/a85cd69a-5143-4e23-9df4-8e6d20ce347c)
+![image](https://github.com/user-attachments/assets/f0231b04-2502-4a1f-ba1d-0f502d30cbf9)
+
+exp3 vs exp7
+exp4 vs exp8
 ## FL reaction to SC vs Centralized reaction
 
 
